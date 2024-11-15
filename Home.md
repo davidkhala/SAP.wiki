@@ -1,3 +1,4 @@
 Welcome to the SAP wiki!
 
-![image](https://github.com/user-attachments/assets/3d840856-8f3a-4a12-b5d1-3b90994900fe)
+![image](https://github.com/user-attachments/assets/195cc52e-96e4-4cc7-bbd4-792fc94603e0)
+
