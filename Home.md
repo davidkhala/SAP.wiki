@@ -1,1 +1,1 @@
-Welcome to the sap wiki!
+Welcome to the SAP wiki!
