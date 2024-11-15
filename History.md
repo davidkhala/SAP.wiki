@@ -5,6 +5,10 @@ On April 1, 1972, five former IBM employees - Dietmar Hopp, Hasso Plattner, Clau
 
 Their idea was to **create standard enterprise software** that integrated all business processes and enabled **data processing in real time**.
 
+By year end, they completed a materials, information, and accounting system known as “MIAS”.
+
+1973: The company launched its first financial accounting system “SAP R/1”.
+
 ## Scale
 In 1980, SAP's roughly 80 employees moved into their first own office building in Waldorf, Germany.
 
