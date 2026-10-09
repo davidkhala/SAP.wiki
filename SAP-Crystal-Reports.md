@@ -1,6 +1,4 @@
 
-# SAP Crystal Reports
-
 Part of SAP Data Cloud
 - https://www.sap.com/products/data-cloud/crystal-reports.html
 
