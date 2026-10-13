@@ -20,3 +20,4 @@ SP40
 - [SAP Crystal Reports for Visual Studio SP40 Click Once](https://origin-az.softwaredownloads.sap.com/public/file/0020000000375112026)
   - Full language version of Runtime Engine for .NET framework
 - [SAP Crystal Reports for Visual Studio SP40 Merge Modules 64-bit](https://origin-az.softwaredownloads.sap.com/public/file/0020000000375122026)
+  - a bundle of `.msm` files
