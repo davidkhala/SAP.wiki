@@ -13,6 +13,7 @@ SAP Crystal Reports 2025 (64 bit) perpetual
 # SAP Crystal Reports for Visual Studio 
 SP40
 - [SAP Crystal Reports for Visual Studio SP40 CR Runtime 64-bit MSI](https://origin-az.softwaredownloads.sap.com/public/file/0020000000374522026)
+  - SAP Crystal Reports version for Microsoft Visual Studio
 - [SAP Crystal Reports for Visual Studio SP40 64b installer (VS 2022 and above)](https://origin-az.softwaredownloads.sap.com/public/file/0020000000374512026)
   - Runtime Engine for .NET framework
 - [SAP Crystal Reports for Visual Studio SP40 JDBC /WebService /XML DataDriver](https://origin-az.softwaredownloads.sap.com/public/file/0020000000375092026)
